@@ -1,0 +1,11 @@
+# Keep the Composer package lean: these are only needed to develop the add-on,
+# not to run it. Packagist builds the dist archive with these paths excluded.
+/.github                export-ignore
+/docs                   export-ignore
+/tests                  export-ignore
+/video                  export-ignore
+/resources/js/__tests__ export-ignore
+/.gitattributes         export-ignore
+/.gitignore             export-ignore
+/phpunit.xml            export-ignore
+/vitest.config.js       export-ignore
