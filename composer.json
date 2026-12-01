@@ -21,6 +21,9 @@
             "Eminos\\StatamicFieldItemRelationship\\Tests\\": "tests"
         }
     },
+    "scripts": {
+        "test": "pest"
+    },
     "extra": {
         "statamic": {
             "name": "Statamic Field Item Relationship",
